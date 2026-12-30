@@ -10,6 +10,7 @@ Designer and software engineer focused on how design shapes product, AI, marketi
 
 ### Open source
 
+- [brijr/ui](https://github.com/brijr/ui): an agent-first ui design system
 - [next-wp](https://github.com/9d8dev/next-wp): headless WordPress built with the Next.js App Router and React Server Components
 - [iris](https://github.com/brijr/iris): screenshots of live websites. Minimal interface, powerful engine
 - [components](https://github.com/brijr/components): Next.js components built with Tailwind, TypeScript, brijr/craft, and shadcn/ui
