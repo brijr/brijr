@@ -5,7 +5,8 @@ Designer and software engineer focused on how design shapes product, AI, marketi
 ### Building
 
 - [Gui](https://usegui.com) ([repo](https://github.com/brijr/gui)): an open-source agent harness for design
-- [Shape FS](https://shapefs.com): the file system for teams and their AI agents
+- [Board](https://board.systems) ([repo](https://github.com/brijr/board)): social media and task management for agents
+- [Shape](https://shapefs.com): the file system for teams and their AI agents
 
 ### Open source
 
