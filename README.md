@@ -10,7 +10,7 @@ Designer and software engineer focused on how design shapes product, AI, marketi
 
 ### Open source
 
-- [next-wp](https://github.com/9d8dev/next-wp) (1.3k★): headless WordPress built with the Next.js App Router and React Server Components
+- [next-wp](https://github.com/9d8dev/next-wp): headless WordPress built with the Next.js App Router and React Server Components
 - [iris](https://github.com/brijr/iris): screenshots of live websites. Minimal interface, powerful engine
 - [components](https://github.com/brijr/components): Next.js components built with Tailwind, TypeScript, brijr/craft, and shadcn/ui
 - [router](https://github.com/9d8dev/router): headless form handling and lead routing for marketing-minded developers
