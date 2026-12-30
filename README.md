@@ -20,5 +20,3 @@ Designer and software engineer focused on how design shapes product, AI, marketi
 ### Elsewhere
 
 [bridger.to](https://bridger.to) · [X](https://x.com/bridgerto) · [LinkedIn](https://www.linkedin.com/in/brijr)
-
-DO THE [WORK](https://bridger.to/work)
